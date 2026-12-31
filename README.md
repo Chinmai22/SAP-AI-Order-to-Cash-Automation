@@ -102,8 +102,6 @@ The development journey covers:
 
 The initial database foundation and sales order creation functionality are being developed. AI integration and the interactive application will be introduced in subsequent phases.
 
----
 
-**Author:** Chinmai Deepika Murugan
 
-*Learning, building, and exploring the possibilities of AI in enterprise business processes.*
+
